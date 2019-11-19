@@ -1,0 +1,1 @@
+Written in C++ this is a static ray tracer utilizing the Turner-Witted path tracing algorithm.
