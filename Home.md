@@ -1,1 +1,1 @@
-Written in C++ this is a static ray tracer utilizing the Turner-Witted path tracing algorithm.
+Written in C++ this a static ray tracer utilizes the Turner-Witted path tracing algorithm to render spheres to an offline file. Implemented from the Book "Ray Tracing in One Weekend" by Pete Shirley.
